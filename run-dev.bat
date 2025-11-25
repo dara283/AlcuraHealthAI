@@ -1,0 +1,3 @@
+@echo off
+echo Starting AlcuraHealthAI in Development Mode...
+npm run electron-dev

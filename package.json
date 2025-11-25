@@ -1,0 +1,17 @@
+{
+  "name": "alcura-health-ai",
+  "version": "1.0.0",
+  "description": "AlcuraHealthAI Desktop Application",
+  "main": "electron/main.js",
+  "scripts": {
+    "electron": "electron .",
+    "electron-dev": "electron . --dev",
+    "build": "npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^39.1.1"
+  }
+}
